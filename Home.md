@@ -5,16 +5,10 @@ The task:
 
 Choose any automation framework + programming language to create tests for this scenario:
 1. Log into the Web version of Base. 
- * init top bar section
- * a) Delete all Leads if exist
 2. Create a new Lead with random name
 3. Check that its Lead status is "New"
 4. Go into Settings / Leads / Lead statuses and change the name of the "New" status to a different name.
-  * init settings section
- 5. Go back to the Lead to check if the name change is reflected.
-    * init top bar section
-  * a) Set Leads status back
-    * init settings section
+5. Go back to the Lead to check if the name change is reflected.
 
 I decide to choose ruby and watir as technology that I haven't used in my experience. 
 
