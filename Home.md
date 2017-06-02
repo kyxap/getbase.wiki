@@ -2,6 +2,7 @@
 One of tech task for QA Automation position (Ruby, Watir).
 
 The task:
+
 Choose any automation framework + programming language to create tests for this scenario:
 1. Log into the Web version of Base. 
 init top bar section
